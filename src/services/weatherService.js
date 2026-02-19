@@ -2,7 +2,7 @@ import axios from 'axios';
 
 const API_KEY = import.meta.env.VITE_WEATHER_API_KEY;
 // Note: Weatherstack free tier only supports HTTP
-const BASE_URL = import.meta.env.VITE_WEATHER_API_BASE_URL;
+const BASE_URL = import.meta.env.VITE_WEATHER_API_BASE_URL || '/api/';
 
 const apiClient = axios.create({
     baseURL: BASE_URL,
